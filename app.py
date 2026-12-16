@@ -26,6 +26,7 @@ def xem_hang_doi():
 
 
 def in_tiep():
+    """In lenh dau hang doi, tru giay_con, tra ve tien in. Tra ve -1 neu hang doi trong hoac khong du giay."""
     global giay_con
     if not hang_doi or hang_doi[0]["so_trang"] > giay_con:
         return -1
