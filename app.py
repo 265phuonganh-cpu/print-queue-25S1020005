@@ -26,7 +26,13 @@ def xem_hang_doi():
 
 
 def in_tiep():
-    pass
+    """In lenh dau hang doi, tru giay_con, tra ve tien in. Tra ve -1 neu hang doi trong hoac khong du giay."""
+    global giay_con
+    if not hang_doi or hang_doi[0]["so_trang"] > giay_con:
+        return -1
+    lenh = hang_doi.pop(0)
+    giay_con -= lenh["so_trang"]
+    return lenh["so_trang"] * GIA_TRANG
 
 
 if __name__ == "__main__":
