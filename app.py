@@ -17,7 +17,12 @@ def gui_lenh_in(ma_sv, so_trang):
 
 
 def xem_hang_doi():
-    pass
+    """In cac lenh theo thu tu (so thu tu, ma sinh vien, so trang) va tra ve tong so trang dang cho."""
+    tong = 0
+    for i, lenh in enumerate(hang_doi, start=1):
+        print(f'{i}. {lenh["ma_sv"]} - {lenh["so_trang"]} trang')
+        tong += lenh["so_trang"]
+    return tong
 
 
 def in_tiep():
