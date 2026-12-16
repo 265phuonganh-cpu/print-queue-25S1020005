@@ -6,6 +6,7 @@ hang_doi = []  # mỗi lệnh in: {"ma_sv": ..., "so_trang": ...}, theo thứ t�
 
 
 def gui_lenh_in(ma_sv, so_trang):
+    """Them lenh in vao cuoi hang doi. False neu so trang ngoai 1..TRANG_TOI_DA hoac sinh vien dang co lenh cho."""
     if so_trang < 1 or so_trang > TRANG_TOI_DA:
         return False
     for lenh in hang_doi:
